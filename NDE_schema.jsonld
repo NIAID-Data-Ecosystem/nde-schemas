@@ -2821,7 +2821,7 @@
         "@id": "niaid:ComputationalTool"
       },
       "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.2 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Changed marginality of 'creditText', 'infectiousAgent', 'healthCondition', 'species' from 'optional' to 'recommended'",
+      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Changed marginality of 'creditText', 'infectiousAgent', 'healthCondition', 'species' from 'optional' to 'recommended'. Removed 'provider'.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -13751,7 +13751,7 @@
         "@id": "nde:ResourceCatalog"
       },
       "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.5 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'creditText' from 'optional' to 'recommended'. Updated parent class of DataCollection to be ResourceCatalog rather than Dataset.",
+      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'creditText' from 'optional' to 'recommended'. Added 'sample'. Updated parent class of DataCollection to be ResourceCatalog rather than Dataset.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
