@@ -19,8 +19,8 @@
       "rdfs:subClassOf": {
         "@id": "niaid:Dataset"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.3 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Add 'contentSize' to DataDownload object for distribution, drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'sample' and 'creditText' from 'optional' to 'recommended'.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.4 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -1861,7 +1861,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -1946,30 +1956,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affiliation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
+                  {
+                      "$ref": "#/definitions/organization"
                   }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -2005,7 +2002,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -2820,8 +2827,8 @@
       "rdfs:subClassOf": {
         "@id": "niaid:ComputationalTool"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.2 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Changed marginality of 'creditText', 'infectiousAgent', 'healthCondition', 'species' from 'optional' to 'recommended'. Removed 'provider'.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.3 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliationa and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -4642,7 +4649,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -4703,7 +4720,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -4725,30 +4752,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affiliation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
-                  }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                  {
+                      "$ref": "#/definitions/organization"
+                  }           
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -4784,7 +4798,17 @@
                 "description": "Role the person played in creating the computational tool",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -5006,8 +5030,8 @@
       "rdfs:subClassOf": {
         "@id": "schema:Collection"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.6 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Add 'contentSize' to DataDownload object for distribution, drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'creativeWorkStatus' and 'creditText' from 'optional' to 'recommended'.  Add 'publishingPrinciples' to enable information on Data Submission Standards.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.7 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role. Clean up collectionType options and provide disambiguatingDefinition.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -6444,27 +6468,37 @@
           },
           "collectionType": {
             "description": "The type of resource/resource catalog that best describes the work.",
-            "abstract": "Categories that describe the resource, as classified by the Discovery Portal or others",
+            "abstract": "Resource Type is a Portal-specific classification that indicates how repository content is organized and displayed within the Portal.",
             "alternateName": "Resource Type",
+            "disambiguatingDescription": "Dataset Repository: A repository which holds Dataset records. Dataset metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Computational Tool Repository: A repository which holds Computational Tool records. Tool metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Data Repository: A repository which holds other types of records. Records of a searchable type are aggregated from the original source and used to create Data Collection records in the Discovery Portal. Multiple records submitted to a Data Repository may end up as a single Data Collection record in the Discovery Portal.; Resource Catalog: A manually curated record about the repository/resource/portal etc. itself. Repositories displayed only as Resource Catalogs in the Discovery Portal are not sources of record ingest at this time.; Sample Repository: A repository which holds biological specimen or sample records. Metadata records about samples are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Program Collection: A manually curated record about a research program or network.; other: defined in NCIT or T4FS",
             "anyOf": [
               {
                 "type": "string",
-                "enum": ["Dataset Repository", "Computational Tool Repository", "Data Repository", "Resource Catalog", "Sample Repository", "Program Repository", "Knowledge Base", "Ontology", "Terminology", "Database", "Dataset", "Metadata Catalog", "Archive", "Cloud Ecosystem", "Corpus", "Repository", "Controlled Vocabulary", "Registry", "Data Dictionary", "Data Mart", "Data Warehouse", "Data Store", "Data Collection", "Portal"]
+                "enum": ["Dataset Repository", "Computational Tool Repository", "Data Repository", "Resource Catalog", "Sample Repository", "Program Collection"]
               },
               {
-                  "$ref": "#/definitions/collectiontypes"
+                  "$ref": "#/definitions/ncitcollectiontypes"
               },
               {
                 "type": "array",
                 "items": {
-                  "$ref": "#/definitions/collectiontypes"
+                  "$ref": "#/definitions/ncitcollectiontypes"
                 }
               },
               {
                 "type": "array",
                 "items": {
                   "type": "string",
-                  "enum": ["Dataset Repository", "Computational Tool Repository", "Data Repository", "Resource Catalog", "Sample Repository", "Program Repository", "Knowledge Base", "Ontology", "Terminology", "Database", "Dataset", "Metadata Catalog", "Archive", "Cloud Ecosystem", "Corpus", "Repository", "Controlled Vocabulary", "Registry", "Data Dictionary", "Data Mart", "Data Warehouse", "Data Store", "Data Collection", "Portal"]
+                  "enum": ["Dataset Repository", "Computational Tool Repository", "Data Repository", "Resource Catalog", "Sample Repository", "Program Collection"]
+                }
+              },
+              {
+                  "$ref": "#/definitions/faircollectiontypes"
+              },
+              {
+                "type": "array",
+                "items": {
+                  "$ref": "#/definitions/faircollectiontypes"
                 }
               }
             ],
@@ -6966,7 +7000,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -7029,7 +7073,17 @@
                 "description": "What role the organization played in creating the resource",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -7051,30 +7105,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affilation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
-                  }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                  {
+                      "$ref": "#/definitions/organization"
+                  }  
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -7110,7 +7151,17 @@
                 "description": "Role the person played in creating the resource catalog",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -7205,13 +7256,23 @@
             "recommended": ["value"],
             "optional": ["maxValue","minValue"]
           },
-          "collectiontypes": {
+          "ncitcollectiontypes": {
             "description": "potential ontology-linked resource types",
             "@type": "DefinedTerm",
             "type": "string",
             "vocabulary": {
               "ontology": ["ncit"],
               "children_of": ["http://purl.obolibrary.org/obo/NCIT_C16048"]
+            },
+            "strict": false
+          },
+          "faircollectiontypes": {
+            "description": "potential ontology-linked resource types",
+            "@type": "DefinedTerm",
+            "type": "string",
+            "vocabulary": {
+              "ontology": ["t4fs"],
+              "children_of": ["http://purl.obolibrary.org/obo/T4FS_0000372"]
             },
             "strict": false
           },
@@ -7428,8 +7489,8 @@
       "rdfs:subClassOf": {
         "@id": "schema:DefinedTerm"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v1.3 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v1.4 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -7627,7 +7688,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -7690,7 +7761,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -7712,30 +7793,18 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affiliation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
+                  {
+                      "$ref": "#/definitions/organization"
                   }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+
+                    ]
               },
               "name": {
                 "description": "Name of the person",
@@ -7771,7 +7840,17 @@
                 "description": "Role the person played in creating the resource catalog",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -7833,8 +7912,8 @@
           "@id": "schema:CreativeWork"
         }
       ],
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.9 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'creativeWorkStatus' and 'creditText' from 'optional' to 'recommended'. Updated 'locationType' enum values for 'AdministrativeArea' object to allow for coverage of 'itemLocation' and 'locationOfOrigin' so that 'spatialCoverage' could be used instead and dropped 'itemLocation' and 'locationOfOrigin'. Changed marginality of 'spatialCoverage' from 'optional' to 'recommended'.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v1.0 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -10296,7 +10375,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -10359,7 +10448,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -10381,30 +10480,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the resource",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
+                  {
+                      "$ref": "#/definitions/organization"
                   }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -10440,7 +10526,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -10770,8 +10866,8 @@
       "rdfs:subClassOf": {
           "@id": "schema:ItemList"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.5 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Updated 'locationType' enum values for 'AdministrativeArea' object to allow for coverage of 'itemLocation' and 'locationOfOrigin' so that 'spatialCoverage' could be used instead and dropped 'itemLocation' and 'locationOfOrigin'.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.6 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -11329,7 +11425,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -11392,7 +11498,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -11414,30 +11530,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affiliation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
+                  {
+                      "$ref": "#/definitions/organization"
                   }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -11473,7 +11576,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
@@ -13750,8 +13863,8 @@
       "rdfs:subClassOf": {
         "@id": "nde:ResourceCatalog"
       },
-      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.5 - 2026.11.18"],
-      "dct:provenance":"Changes since previous version: Add 'abstract' and 'alternateName' to every property to include definitions and labels for UI. Add 'disambiguatingDescription' to properties with enum values to provide structured definitions of enum values. Drop 'title' from reusable Person objects, drop 'affiliation' from reusable Organization objects, add 'geo' to 'AdministrativeArea' objects, add 'identifier' to DataCatalog objects for 'includedInDataCatalog'. Replaced 'itemReviewed' with 'reviewAspect' in AggregateRating objects. Changed marginality of 'creditText' from 'optional' to 'recommended'. Added 'sample'. Updated parent class of DataCollection to be ResourceCatalog rather than Dataset.",
+      "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v0.6 - 2026.12.10"],
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -15631,7 +15744,17 @@
                 "description": "What role the organization played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -15694,7 +15817,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the organization",
@@ -15716,30 +15849,17 @@
               "affiliation": {
                 "abstract": "The person's institutional or organizational affiliation",
                 "alternateName": "Affiliation",
-                "type": "object",
-                "properties": {
-                  "name": {
-                    "description": "Name of the affiliation, such as a university",
-                    "abstract": "The full official name of the affiliation",
-                    "alternateName": "Name",
-                    "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/definitions/organization"
+                    }
                   },
-                  "identifier": {
-                    "description": "An identifier for the affiliation",
-                    "abstract": "ID of the affiliation",
-                    "alternateName": "Identifier",
-                    "type": "string"
-                  },
-                  "url": {
-                    "description": "URL of the affiliation",
-                    "abstract": "The main website URL of the affiliation",
-                    "alternateName": "URL",
-                    "type": "string",
-                    "format": "uri"
+                  {
+                      "$ref": "#/definitions/organization"
                   }
-                },
-                "required": ["name"],
-                "optional": ["identifier", "url"]
+                ]
               },
               "name": {
                 "description": "Name of the person",
@@ -15775,7 +15895,17 @@
                 "description": "Role the person played in creating the dataset",
                 "abstract": "The role played by an individual or organization",
                 "alternateName": "Role",
-                "type": "string"
+                "oneOf": [
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  {
+                    "type": "string"
+                  }
+                ]
               },
               "url": {
                 "description": "Link to the homepage or other web content describing the person",
