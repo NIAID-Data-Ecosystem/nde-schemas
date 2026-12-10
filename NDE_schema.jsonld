@@ -5870,7 +5870,7 @@
           },
           "genre": {
             "description": "Whether the resource is IID domain specific or generalist.",
-            "abstract": "WThe research area or area of knowledge covered by the resource",
+            "abstract": "The research area or area of knowledge covered by the resource",
             "alternateName": "Research Domain",
             "owl:cardinality": "many",
             "anyOf": [
