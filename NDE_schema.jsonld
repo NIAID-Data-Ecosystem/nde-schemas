@@ -13,7 +13,7 @@
     {
       "@id": "nde:Dataset",
       "@type": "rdfs:Class",
-      "rdfs:comment": "Datasets contained in the NIAID Data Ecosystem. A dataset is a collection of data of a particular experimental type. The NIAID Data Ecosystem is an environment to find and access and infectious and immune-mediated disease data and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
+      "rdfs:comment": "Datasets contained in the NIAID Data Ecosystem. A dataset is a collection of data of a particular experimental type. The NIAID Data Ecosystem is an environment to find and access infectious and immune-mediated disease data and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
       "abstract": "Datasets contained in the NIAID Data Ecosystem. A dataset is a collection of data of a particular experimental type.",
       "rdfs:label": "Dataset",
       "rdfs:subClassOf": {
@@ -640,7 +640,7 @@
             "owl:cardinality": "one"
           },
           "measurementTechnique": {
-            "description": "A technique or technology used in a  dataset corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is molecule concentration, measurementTechnique could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\".",
+            "description": "A technique or technology used in a dataset corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is molecule concentration, measurementTechnique could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\".",
             "abstract": "Methods or technologies used to generate the resource",
             "alternateName": "Measurement Technique",
             "anyOf": [
@@ -1191,7 +1191,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -1245,7 +1245,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -1460,7 +1460,7 @@
         "optional": ["isRelatedTo", "isSimilarTo", "isBasisFor", "nctid", "abstract", "aggregateRating", "creator", "hasPart", "inLanguage", "isAccessibleForFree", "isPartOf", "version", "alternateName", "mainEntityOfPage", "sameAs", "relationship","sourceOrganization", "creativeWorkStatus"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a resource which is cited by the dataset (ie- is a derivative of the dataset) , related to the dataset, or from which the dataset was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the dataset (i.e., is derived from the dataset), is related to the dataset, or on which the dataset is based (i.e., the dataset is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
@@ -1619,7 +1619,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -2656,13 +2656,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -2690,13 +2690,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -2749,7 +2749,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn’t part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth’s seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn’t fit the categories listed above.",
+                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -2828,7 +2828,7 @@
         "@id": "niaid:ComputationalTool"
       },
       "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.3 - 2026.12.10"],
-      "dct:provenance":"Changes since previous version: Enable multiple values for affiliationa and role.",
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
@@ -3414,7 +3414,7 @@
           },
           "applicationSubCategory": {
             "description": "A subcategory of the computational tool, like gene regulation.",
-            "abstract": "More narrow software categoryy",
+            "abstract": "More narrow software category",
             "alternateName": "Application Subtype",
             "anyOf": [
               {
@@ -3820,7 +3820,7 @@
             "enum": ["Closed", "Open", "Restricted", "Embargoed"]
           },
           "contributor": {
-            "description": "A secondary contributor to the developement or maintenance of the computational tool.",
+            "description": "A secondary contributor to the development or maintenance of the computational tool.",
             "abstract": "Individual(s) or organization(s) that contributed to the resource",
             "alternateName": "Contributor",
             "oneOf": [
@@ -4248,7 +4248,7 @@
         "optional": ["isBasisFor", "isRelatedTo", "isSimilarTo", "applicationSuite", "availableOnDevice", "downloadUrl", "processorRequirements", "softwareAddOn", "softwareHelp", "aggregateRating", "contributor", "creator", "dateCreated", "datePublished", "discussionUrl", "hasPart", "inLanguage", "isAccessibleForFree", "isBasedOn", "isPartOf", "keywords", "sdPublisher", "thumbnailUrl", "mainEntityOfPage", "sameAs","sourceOrganization", "creativeWorkStatus"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a resource which is cited by the dataset (ie- is a derivative of the dataset) , related to the dataset, or from which the dataset was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the computational tool (i.e., is derived from the computational tool), is related to the computational tool, or on which the computational tool is based (i.e., the computational tool is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
@@ -4460,7 +4460,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -4623,7 +4623,7 @@
               },
               "name": {
                 "description": "Name of the organization",
-                "abstract": "The full official name of the oorganization",
+                "abstract": "The full official name of the organization",
                 "alternateName": "Name",
                 "type": "string"
               },
@@ -5024,20 +5024,20 @@
     {
       "@id": "nde:ResourceCatalog",
       "@type": "rdfs:Class",
-      "rdfs:comment": "ResourceCatalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc. The NIAID Data Ecosystem is an environment to find and access and infectious and immune-mediated disease data, resources and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
+      "rdfs:comment": "ResourceCatalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc. The NIAID Data Ecosystem is an environment to find and access infectious and immune-mediated disease data, resources and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
       "abstract": "ResourceCatalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc.",
       "rdfs:label": "ResourceCatalog",
       "rdfs:subClassOf": {
         "@id": "schema:Collection"
       },
       "schema:schemaVersion":["https://schema.org/docs/releases.html#v18.0","v2.7 - 2026.12.10"],
-      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role. Clean up collectionType options and provide disambiguatingDefinition.",
+      "dct:provenance":"Changes since previous version: Enable multiple values for affiliation and role. Clean up collectionType options and provide disambiguatingDescription.",
       "$validation": {
         "$schema": "http://json-schema.org/draft-07/schema#",
         "type": "object",
         "properties": {
           "about": {
-            "description": "The entity type or class encapsulated by the records in this resource. For example, if a repository has a record on CDK2, and metadata about the genetic sequence, epigentic annotation, gene locus, etc-- the entity type would be Gene, and the resource contains data 'about' Genes. These should be formatted as DefinedTerm objects (mapped to ontology terms) for easier standardization.",
+            "description": "The entity type or class encapsulated by the records in this resource. For example, if a repository has a record on CDK2, and metadata about the genetic sequence, epigenetic annotation, gene locus, etc.-- the entity type would be Gene, and the resource contains data 'about' Genes. These should be formatted as DefinedTerm objects (mapped to ontology terms) for easier standardization.",
             "abstract": "The (schema.org) types or classes of records included in the resource",
             "alternateName": "Content Type",
             "oneOf": [
@@ -5661,7 +5661,7 @@
             "owl:cardinality": "one"
           },
           "measurementTechnique": {
-            "description": "A technique or technology used in a  dataset corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is molecule concentration, measurementTechnique could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\".",
+            "description": "A technique or technology used in a dataset corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is molecule concentration, measurementTechnique could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\".",
             "abstract": "Methods or technologies used to generate the resource",
             "alternateName": "Measurement Technique",
             "anyOf": [
@@ -6072,7 +6072,7 @@
                 "type": "object",
                 "properties": {
                   "interactionType": {
-                    "description": "The Action representing the type of interaction. For up votes, +1s, etc. use LikeAction. For down votes use   DislikeAction. Otherwise, use the most specific Action.",
+                    "description": "The Action representing the type of interaction. For up votes, +1s, etc. use LikeAction. For down votes use DislikeAction. Otherwise, use the most specific Action.",
                     "abstract": "The kind of user interaction being counted",
                     "alternateName": "Interaction Type",            
                     "type": "string"
@@ -6247,7 +6247,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -6301,7 +6301,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -6371,7 +6371,7 @@
             "type": "string"
           },
           "identifier": {
-            "description": "Resource catalog identifier or accession number, such as a digital object identifier (DOI),  etc.",
+            "description": "Resource catalog identifier or accession number, such as a digital object identifier (DOI), etc.",
             "abstract": "A unique ID for the resource",
             "alternateName": "Identifier",
             "oneOf": [
@@ -6557,10 +6557,10 @@
             "owl:cardinality": "one"
           },
           "creativeWorkStatus": {
-            "description": "The status of the ResourceCatalog. Expected to be one of the following values: Draft (The resources is under development), Active (The resource is currently working and available), Maintenance (The resource is temporarily unavailable for maintenance), Accepting Data (The resource is Active AND Accepting submissions), Not Accepting Data (The resource is Active but is NOT Accepting submissions), Retired (The resource is no longer available).",
+            "description": "The status of the ResourceCatalog. Expected to be one of the following values: Draft (The resource is under development), Active (The resource is currently working and available), Maintenance (The resource is temporarily unavailable for maintenance), Accepting Data (The resource is Active AND Accepting submissions), Not Accepting Data (The resource is Active but is NOT Accepting submissions), Retired (The resource is no longer available).",
             "abstract": "Status of the resource: Active, Accepting Data, Not Accepting Data, Maintenance, Draft, or Retired",
             "alternateName": "Status",
-            "disambiguatingDescription": "Draft: Under development; Active: Currently working and available; Maintenance: Temporarily unavailable for maintenance; Accepting Data: Active AND Accepting submissions; Not Accepting Data: Active but is NOT Accepting submissions; Retired: No longer available).",
+            "disambiguatingDescription": "Draft: Under development; Active: Currently working and available; Maintenance: Temporarily unavailable for maintenance; Accepting Data: Active AND Accepting submissions; Not Accepting Data: Active but is NOT Accepting submissions; Retired: No longer available.",
             "type": "string",
             "enum": ["Draft", "Active", "Maintenance", "Accepting Data", "Not Accepting Data", "Retired"],
             "owl:cardinality": "one"
@@ -6599,7 +6599,7 @@
         "optional": ["isRelatedTo", "isSimilarTo", "isBasisFor", "distribution", "abstract", "aggregateRating", "creator", "hasPart", "inLanguage", "isAccessibleForFree", "isPartOf", "version", "alternateName", "mainEntityOfPage", "sameAs", "relationship", "sourceOrganization", "archivedAt"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a publication which is cited by the resource catalog (ie- is a derivative of the resource catalog), related to the resource catalog, or from which the resource catalog was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the resource catalog (i.e., is derived from the resource catalog), is related to the resource catalog, or on which the resource catalog is based (i.e., the resource catalog is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
@@ -6765,7 +6765,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -7188,13 +7188,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -7234,13 +7234,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -7412,7 +7412,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn’t part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth’s seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn’t fit the categories listed above.",
+                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -9142,7 +9142,7 @@
             "owl:cardinality": "many"
           },
           "measurementTechnique": {
-            "description": "A technique or technology used in the collection or processing of the sample corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is cell density or cell counts, measurementTechnique could be:  \"centrifugation\" or \"flow cytometry\".",
+            "description": "A technique or technology used in the collection or processing of the sample corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is cell density or cell counts, measurementTechnique could be: \"centrifugation\" or \"flow cytometry\".",
             "abstract": "Methods or technologies used to generate the resource",
             "alternateName": "Measurement Technique",
             "anyOf": [
@@ -9746,7 +9746,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -9800,7 +9800,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -9884,7 +9884,7 @@
             "description": "The status of the Sample. Expected to be one of the following values: Bespoke (The sample is made-to-order), Available (The sample is currently available), Backordered (The sample is temporarily unavailable or out-of-stock), Retired (The sample is no longer available).",
             "abstract": "Status of the resource: Bespoke, Available, Backordered, or Retired",
             "alternateName": "Status",
-            "disambiguatingDescription": "Bespoke: Made-to-order); Available: Currently available); Backordered: Temporarily unavailable or out-of-stock; Retired: No longer available",
+            "disambiguatingDescription": "Bespoke: Made-to-order; Available: Currently available; Backordered: Temporarily unavailable or out-of-stock; Retired: No longer available",
             "type": "string",
             "enum": ["Bespoke", "Available", "Backordered", "Retired"],
             "owl:cardinality": "one"
@@ -9909,7 +9909,7 @@
           "additionalType": {
             "description": "The subclassification of the Sample based on where it was intended to be indexed. Use 'ExperimentalRunSample' for samples intended for sequencing and other experimental run repositories vs 'BioSample' for samples intended for biospecimen, biobank, or other biological reagent repositories. If a sample is expected to be indexed in both types, use an array and list both types.",
             "abstract": "More classifications for the sample",
-            "alternativeName": "Also Classified As",
+            "alternateName": "Also Classified As",
             "disambiguatingDescription": "ExperimentalRunSample: samples intended for sequencing and other experimental run repositories; BioSample: samples intended for biospecimen, biobank, or other biological reagent repositories",
             "anyOf": [
               {
@@ -9974,13 +9974,13 @@
         "optional": ["associatedPhenotype", "associatedGenotype", "citedBy", "isRelatedTo", "isSimilarTo", "isBasisFor", "isBasedOn", "hasPart","isPartOf", "anatomicalSystem", "sampleQuantity", "sampleState", "sampleStorageTemperature", "distribution", "measurementTechnique", "variableMeasured", "environmentalSystem", "aggregateRating", "experimentalPurpose", "maintainer", "dateCreated", "datePublished", "temporalCoverage", "additionalProperty", "additionalType"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a resource which is cited by the dataset (ie- is a derivative of the dataset) , related to the dataset, or from which the dataset was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the sample (i.e., is derived from the sample), is related to the sample, or on which the sample is based (i.e., the sample is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
               "author": {
                 "description": "Author(s) of the publication",
-                "abstract": "Individual(s) or organization(s) who created the referece",
+                "abstract": "Individual(s) or organization(s) who created the reference",
                 "alternateName": "Author",
                 "anyOf": [
                   {
@@ -10133,7 +10133,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -10644,13 +10644,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -10788,7 +10788,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn’t part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth’s seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn’t fit the categories listed above.",
+                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -11024,7 +11024,7 @@
         "optional": ["name", "description"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a resource which is cited by the dataset (ie- is a derivative of the dataset) , related to the dataset, or from which the dataset was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the sample collection (i.e., is derived from the sample collection), is related to the sample collection, or on which the sample collection is based (i.e., the sample collection is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
@@ -11183,7 +11183,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -11694,13 +11694,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -11728,13 +11728,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -12983,7 +12983,7 @@
                 "owl:cardinality": "many"
               },
               "measurementTechnique": {
-                "description": "A technique or technology used in the collection or processing of the sample corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is cell density or cell counts, measurementTechnique could be:  \"centrifugation\" or \"flow cytometry\".",
+                "description": "A technique or technology used in the collection or processing of the sample corresponding to the method used for measuring the corresponding variable(s) (described using variableMeasured). For example, if variableMeasured is cell density or cell counts, measurementTechnique could be: \"centrifugation\" or \"flow cytometry\".",
                 "abstract": "Methods or technologies used to generate the resource",
                 "alternateName": "Measurement Technique",
                 "anyOf": [
@@ -13621,7 +13621,7 @@
                           "description": "Categorization of how the date/temporal interval relates to the dataset",
                           "abstract": "The kind of temporal information",
                           "alternateName": "Time Period Type",
-                          "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                          "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                           "oneOf": [
                             {
                               "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -13675,7 +13675,7 @@
                         "description": "Categorization of how the date/temporal interval relates to the dataset",
                         "abstract": "The kind of temporal information",
                         "alternateName": "Time Period Type",
-                        "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                        "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                         "oneOf": [
                           {
                             "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -13785,7 +13785,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn’t part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth’s seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn’t fit the categories listed above.",
+                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -13857,7 +13857,7 @@
     {
       "@id": "nde:DataCollection",
       "@type": "rdfs:Class",
-      "rdfs:comment": "Data collections contained in the NIAID Data Ecosystem. A data collection is a collection of data records from other sources that have been grouped by common search fields. The NIAID Data Ecosystem is an environment to find and access and infectious and immune-mediated disease data and resources to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal aggregates metadata from repository of various data types and harmonizes them to this schema to enable easy cross-platform resource searching and filtering. Data collections are essentially artificial datasets that exist in the NIAID Data Ecosystem to extend the discovery of resources beyond the current scope of the data classes included in the Discovery Portal.",
+      "rdfs:comment": "Data collections contained in the NIAID Data Ecosystem. A data collection is a collection of data records from other sources that have been grouped by common search fields. The NIAID Data Ecosystem is an environment to find and access infectious and immune-mediated disease data and resources to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal aggregates metadata from repository of various data types and harmonizes them to this schema to enable easy cross-platform resource searching and filtering. Data collections are essentially artificial datasets that exist in the NIAID Data Ecosystem to extend the discovery of resources beyond the current scope of the data classes included in the Discovery Portal.",
       "abstract": "Data Collections contained in the NIAID Data Ecosystem. A data collection is a collection of data grouped by common search fields in the NIAID Data Ecosystem.",
       "rdfs:label": "DataCollection",
       "rdfs:subClassOf": {
@@ -13870,7 +13870,7 @@
         "type": "object",
         "properties": {
           "about": {
-            "description": "The entity type or class encapsulated by the records in this data collection. For example, if the records in this collection contain metadata about the genetic sequence, epigentic annotation, gene locus, etc.-- the entity type would be Gene, and the collection contains records 'about' Genes. These should be formatted as DefinedTerm objects (mapped to ontology terms) for easier standardization.",
+            "description": "The entity type or class encapsulated by the records in this data collection. For example, if the records in this collection contain metadata about the genetic sequence, epigenetic annotation, gene locus, etc.-- the entity type would be Gene, and the collection contains records 'about' Genes. These should be formatted as DefinedTerm objects (mapped to ontology terms) for easier standardization.",
             "abstract": "The (schema.org) types or classes of records included in the resource",
             "alternateName": "Content Type",
             "oneOf": [
@@ -14590,7 +14590,7 @@
                     },
                     "name": {
                       "description": "String describing the temporal interval",
-                      "abstract": "The name of the termporal interval",
+                      "abstract": "The name of the temporal interval",
                       "alternateName": "Name",
                       "type": "string"
                     },
@@ -14605,7 +14605,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -14659,7 +14659,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -15125,7 +15125,7 @@
         "optional": ["aggregateRating", "citedBy","hasPart", "identifier", "isAccessibleForFree", "isBasisFor", "isPartOf", "isRelatedTo", "isSimilarTo", "keywords", "sdPublisher", "sourceOrganization", "version"],
         "definitions": {
           "citationobject": {
-            "description": "A citation object for a resource which is cited by the dataset (ie- is a derivative of the dataset) , related to the dataset, or from which the dataset was based on (ie- is derived from).",
+            "description": "A citation object for a resource that cites the data collection (i.e., is derived from the data collection), is related to the data collection, or on which the data collection is based (i.e., the data collection is derived from it).",
             "@type": "ScholarlyArticle",
             "type": "object",
             "properties": {
@@ -15284,7 +15284,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -15976,7 +15976,7 @@
               },
               "description": {
                 "description": "A description of the item.",
-                "abstract" : "An overview of the iteme",
+                "abstract" : "An overview of the item",
                 "alternateName": "Description",
                 "type": "string"
               },
@@ -16594,13 +16594,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -16628,13 +16628,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -16727,7 +16727,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn’t part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth’s seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn’t fit the categories listed above.",
+                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -17110,7 +17110,7 @@
                 "type": "string"
               },
               "propertyID": {
-                "description": "A commonly used identifier for the characteristic represented by the property...",
+                "description": "A commonly used identifier for the characteristic represented by the property.",
                 "abstract": "Identifier for the property being described",
                 "alternateName": "Property ID",
                 "oneOf": [
@@ -17142,7 +17142,7 @@
     {
       "@id": "nde:Inference",
       "@type": "rdfs:Class",
-      "rdfs:comment": "The Inference Type describes a discrete observation, assertion, result/conclusion drawn from and/or about a dataset or a collection of data. Note that while the Inference type itself is used to model or capture a primary observation, assertion, result/conclusion akin to a semantic triple; it's schema.org-based structure may also include provenance-related information (akin to provenance-related semantic triples). Lastly, the schema include key Discovery Portal properties to enable improved search.",
+      "rdfs:comment": "The Inference Type describes a discrete observation, assertion, result/conclusion drawn from and/or about a dataset or a collection of data. Note that while the Inference type itself is used to model or capture a primary observation, assertion, result/conclusion akin to a semantic triple; its schema.org-based structure may also include provenance-related information (akin to provenance-related semantic triples). Lastly, the schema include key Discovery Portal properties to enable improved search.",
       "rdfs:label": "Inference",
       "rdfs:subClassOf": {
         "@id": "schema:Observation"
@@ -17156,7 +17156,7 @@
         "type": "object",
         "properties": {
           "observationType": {
-            "description": "One or more categories of the inference. The categories may reflect specific triple patterns or motifs. For example, gene x is upregulated in disease y OR gene x is differentiall expressed in disease y.",
+            "description": "One or more categories of the inference. The categories may reflect specific triple patterns or motifs. For example, gene x is upregulated in disease y OR gene x is differentially expressed in disease y.",
             "abstract": "The kind of observation made",
             "alternateName": "Observation Type",
             "owl:cardinality": "many",
@@ -17421,7 +17421,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: timer period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -17475,7 +17475,7 @@
             ]
           },
           "measurementTechnique": {
-            "description": "A technique, method or technology used in an [[Observation]], [[StatisticalVariable]] or [[Dataset]] (or [[DataDownload]], [[DataCatalog]]), corresponding to the method used for measuring the corresponding variable(s) (for datasets, described using [[variableMeasured]]; for [[Observation]], a [[StatisticalVariable]]). Often but not necessarily each [[variableMeasured]] will have an explicit representation as (or mapping to) an property such as those defined in Schema.org, or other RDF vocabularies and \"knowledge graphs\". In that case the subproperty of [[variableMeasured]] called [[measuredProperty]] is applicable.\n    \nThe [[measurementTechnique]] property helps when extra clarification is needed about how a [[measuredProperty]] was measured. This is oriented towards scientific and scholarly dataset publication but may have broader applicability; it is not intended as a full representation of measurement, but can often serve as a high level summary for dataset discovery. \n\nFor example, if [[variableMeasured]] is: molecule concentration, [[measurementTechnique]] could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\". If the [[variableMeasured]] is \"depression rating\", the [[measurementTechnique]] could be \"Zung Scale\" or \"HAM-D\" or \"Beck Depression Inventory\". \n\nIf there are several [[variableMeasured]] properties recorded for some given data object, use a [[PropertyValue]] for each [[variableMeasured]] and attach the corresponding [[measurementTechnique]]. The value can also be from an enumeration, organized as a [[MeasurementMethodEnum]].",
+            "description": "A technique, method or technology used in an [[Observation]], [[StatisticalVariable]] or [[Dataset]] (or [[DataDownload]], [[DataCatalog]]), corresponding to the method used for measuring the corresponding variable(s) (for datasets, described using [[variableMeasured]]; for [[Observation]], a [[StatisticalVariable]]). Often but not necessarily each [[variableMeasured]] will have an explicit representation as (or mapping to) a property such as those defined in Schema.org, or other RDF vocabularies and \"knowledge graphs\". In that case the subproperty of [[variableMeasured]] called [[measuredProperty]] is applicable.\n    \nThe [[measurementTechnique]] property helps when extra clarification is needed about how a [[measuredProperty]] was measured. This is oriented towards scientific and scholarly dataset publication but may have broader applicability; it is not intended as a full representation of measurement, but can often serve as a high level summary for dataset discovery. \n\nFor example, if [[variableMeasured]] is: molecule concentration, [[measurementTechnique]] could be: \"mass spectrometry\" or \"nmr spectroscopy\" or \"colorimetry\" or \"immunofluorescence\". If the [[variableMeasured]] is \"depression rating\", the [[measurementTechnique]] could be \"Zung Scale\" or \"HAM-D\" or \"Beck Depression Inventory\". \n\nIf there are several [[variableMeasured]] properties recorded for some given data object, use a [[PropertyValue]] for each [[variableMeasured]] and attach the corresponding [[measurementTechnique]]. The value can also be from an enumeration, organized as a [[MeasurementMethodEnum]].",
             "abstract": "Methods or technologies used to generate the resource",
             "alternateName": "Measurement Technique",
             "owl:cardinality": "many",
@@ -17564,7 +17564,7 @@
             "type": "string"
           },
           "variableMeasured": {
-            "description": "The variableMeasured property can indicate (repeated as necessary) the  variables that are measured in some dataset, either described as text or as pairs of identifier and description using PropertyValue, or more explicitly as a [[StatisticalVariable]].",
+            "description": "The variableMeasured property can indicate (repeated as necessary) the variables that are measured in some dataset, either described as text or as pairs of identifier and description using PropertyValue, or more explicitly as a [[StatisticalVariable]].",
             "abstract": "Variables measured within the resource",
             "alternateName": "Variable Measured",
             "owl:cardinality": "one",
@@ -17949,7 +17949,7 @@
                 "type": "string"
               },
               "propertyID": {
-                "description": "A commonly used identifier for the characteristic represented by the property...",
+                "description": "A commonly used identifier for the characteristic represented by the property.",
                 "abstract": "Identifier for the property being described",
                 "alternateName": "Property ID",
                 "oneOf": [
@@ -18771,13 +18771,13 @@
                 "type": "number"
               },
               "maxValue": {
-                "description": "An estimated maximum numberic value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated maximum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Highest value in a range",
                 "alternateName": "Maximum Value",
                 "type": "number"
               },
               "minValue": {
-                "description": "An estimated minumum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
+                "description": "An estimated minimum numeric value if the actual value is not known. Ignore if actual numeric value is known.",
                 "abstract": "Lowest value in a range",
                 "alternateName": "Minimum Value",
                 "type": "number"
@@ -18807,7 +18807,7 @@
               "additionalType": {
                 "description": "Additional type of the referenced work, such as a Sample, Run, Experiment, etc.",
                 "abstract": "More classifications for the resource or reference",
-                "alternativeName": "Also Classified As",
+                "alternateName": "Also Classified As",
                 "anyOf": [
                   {
                     "type": "array",
@@ -19089,7 +19089,7 @@
     {
       "@id": "nde:observationType",
       "@type": "rdf:Property",
-      "rdfs:comment": "One or more categories of the inference. The categories may reflect specific triple patterns or motifs. For example, gene x is upregulated in disease y OR gene x is differentiall expressed in disease y.",
+      "rdfs:comment": "One or more categories of the inference. The categories may reflect specific triple patterns or motifs. For example, gene x is upregulated in disease y OR gene x is differentially expressed in disease y.",
       "rdfs:label": "observationType",
       "schema:domainIncludes": {
         "@id": "nde:Inference"
@@ -19674,7 +19674,7 @@
     {
       "@id": "nde:hasDownload",
       "@type": "rdf:Property",
-      "rdfs:comment": "The resource/resource catalog provides download access to its content. Options: All content (e.g. entire data builds, tools, etc.), Partial content (just data, or just tools, etc.), Record-level (individual records, or selections of records), Aggregate data (aggregations or analyses of the data are downloadable, but not the data itself), , No downloads (information is viewable but not downloadable, users must resort to copy/paste, screenshots, etc.), Prohibited (downloading, copy/pasting, screenshotting the data is prohibited).",
+      "rdfs:comment": "The resource/resource catalog provides download access to its content. Options: All content (e.g. entire data builds, tools, etc.), Partial content (just data, or just tools, etc.), Record-level (individual records, or selections of records), Aggregate data (aggregations or analyses of the data are downloadable, but not the data itself), No downloads (information is viewable but not downloadable, users must resort to copy/paste, screenshots, etc.), Prohibited (downloading, copy/pasting, screenshotting the data is prohibited).",
       "rdfs:label": "hasDownload",
       "schema:domainIncludes": [
         {
