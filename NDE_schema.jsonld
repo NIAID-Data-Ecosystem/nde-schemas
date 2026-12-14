@@ -5749,7 +5749,7 @@
           "abstract": {
             "description": "Short description that summarizes a work.",
             "abstract": "A short summary of the resource",
-            "alternateName": "Abstract",
+            "alternateName": "Description",
             "type": "string",
             "owl:cardinality": "one"
           },
