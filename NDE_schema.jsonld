@@ -851,7 +851,7 @@
             "description": "Conditions that affect the availability of, or method(s) of access to, the work. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), or embargoed (unpublished).",
             "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), or Embargoed (not yet available)",
             "alternateName": "Conditions Of Access",
-            "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available",
+            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed"],
             "owl:cardinality": "one"
@@ -886,7 +886,7 @@
             "description": "The status of the Dataset. Expected to be one of the following values: Draft (The dataset is not yet ready), Active (The dataset is available), Retired (The dataset is no longer available).",
             "abstract": "Status of the resource: Draft (not yet ready), Active (available), Retired (no longer available)",
             "alternateName": "Status",
-            "disambiguatingDescription": "Draft: Not yet ready; Active: Available; Retired: No longer available",
+            "disambiguatingDescription": "Draft: Not yet ready.; Active: Available.; Retired: No longer available.",
             "type": "string",
             "enum": ["Draft", "Active", "Retired"],
             "owl:cardinality": "one"
@@ -1191,7 +1191,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -1245,7 +1245,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -2749,7 +2749,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
+                "disambiguatingDescription": "Province: A large administrative division of a country, often with its own regional government.; District: A subdivision of a province, state, or region used for local administration.; Chiefdom: A territory ruled by a traditional chief, common in parts of West Africa.; Village: A small rural community, usually smaller than a town.; City: A large, densely populated urban area with its own local government.; Country: A sovereign nation with its own government and defined borders.; Prefecture: An administrative division headed by a prefect, used in places like Japan, France, and Guinea.; Sub-prefecture: A smaller administrative unit within a prefecture.; Clan: A group of families who share a common ancestor or heritage.; Federal Capital Territory: A special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state.; State: A self-governing region within a federal country, such as Nigeria or the United States.; Local Government Area: The third tier of government in Nigeria, similar to a county or municipality.; Ward: The smallest electoral or administrative unit within a local government area or city.; Region: A broad area defined by geography, culture, or administration, often larger than a district.; Continent: One of Earth's seven major landmasses, such as Africa or Asia.; Military installation: A facility or base used by armed forces for operations, training, or housing.; Other: Any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -2779,7 +2779,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: the subjects reside in the geographic area; Exposure: the subjects were exposed to a disease-causing agent in the geographic area; Collection: the data or samples were collected in the geographic area; Treatment: the subjects or samples were treated in the geographic area; Study location: the study was conducted in the geographic area; Item location: the sample or item is located in the geographic area; Other: there is a different relationship between the geographic area and the resource; Unknown: the relationship between the geographic area and the resource is not known",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -3814,7 +3814,7 @@
             "description": "Conditions that affect the availability of, or method(s) of access to, the work. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), or embargoed (unpublished).",
             "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), or Embargoed (not yet available)",
             "alternateName": "Conditions Of Access",
-            "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available",
+            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.",
             "owl:cardinality": "one",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed"]
@@ -4237,7 +4237,7 @@
             "description": "The status of the ComputationalTool. Expected to be one of the following values: Draft (The tool is under development), Active (The tool is currently working and available), Maintenance (The tool is temporarily unavailable for maintenance), Accepting Data (The tool is Active AND Accepting submissions), Not Accepting Data (The tool is Active but is NOT Accepting submissions), Retired (The tool is no longer being maintained).",
             "abstract": "Status of the resource: Active, Accepting Data, Not Accepting Data, Maintenance, Draft, or Retired",
             "alternateName": "Status",
-            "disambiguatingDescription": "Draft: Under development; Active: Currently working and available; Maintenance: Temporarily unavailable for maintenance; Accepting Data: Active AND Accepting submissions; Not Accepting Data: Active but NOT Accepting submissions; Retired: No longer being maintained",
+            "disambiguatingDescription": "Draft: Under development.; Active: Currently working and available.; Maintenance: Temporarily unavailable for maintenance.; Accepting Data: Active AND Accepting submissions.; Not Accepting Data: Active but NOT Accepting submissions.; Retired: No longer being maintained.",
             "type": "string",
             "enum": ["Draft", "Active", "Maintenance", "Accepting Data", "Not Accepting Data", "Retired"],
             "owl:cardinality": "one"
@@ -5900,7 +5900,7 @@
             "description": "Conditions that affect the availability of, or method(s) of access to, the work. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), embargoed (unpublished), varied (access varies by record), unknown (conditions of access information was not found).",
             "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), Embargoed (not yet available), Varied (differs by record), or Unknown (not found)",
             "alternateName": "Conditions Of Access",
-            "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available; Varied: differs by record; Unknown: not found",
+            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.; Varied: Differs by record.; Unknown: Not found.",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed", "Varied", "Unknown"],
             "owl:cardinality": "one"
@@ -5966,7 +5966,7 @@
             "description": "The resource provides downloads of its contents. Options: All content (e.g. entire data builds, tools, etc.), Partial content (just data, or just tools, etc.), Record-level (individual records, or selections of records), Aggregate data (aggregations or analyses of the data are downloadable, but not the data itself), No downloads (information is viewable but not downloadable, users must resort to copy/paste, screenshots, etc.), Prohibited (downloading, copy/pasting, screenshotting the data is prohibited).",
             "abstract": "The amount of the resource that can be downloaded: All content, Partial content, Record-level, Aggregate data, No downloads, or Prohibited",
             "alternateName": "Download Coverage",
-            "disambiguatingDescription": "All content: entire data builds, tools, etc. can be downloaded; Partial content: only some of the content can be downloaded (e.g. just data or just tools, etc.); Record-level: individual records, or selections of records can be downloaded; Aggregate data: aggregations or analyses of the data are downloadable, but not the data itself; No downloads: information is viewable but not downloadable, users must resort to copy/paste, screenshots, etc.; Prohibited: downloading, copy/pasting, screenshotting the data is prohibited",
+            "disambiguatingDescription": "All content: Entire data builds, tools, etc. can be downloaded.; Partial content: Only some of the content can be downloaded (e.g. just data or just tools, etc.).; Record-level: Individual records, or selections of records can be downloaded.; Aggregate data: Aggregations or analyses of the data are downloadable, but not the data itself.; No downloads: Information is viewable but not downloadable, users must resort to copy/paste, screenshots, etc.; Prohibited: Downloading, copy/pasting, screenshotting the data is prohibited.",
             "type": "string",
             "enum": ["All content", "Partial content", "Record-level", "Aggregate data", "No downloads", "Prohibited"],
             "owl:cardinality": "one"
@@ -6247,7 +6247,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -6301,7 +6301,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -6470,7 +6470,7 @@
             "description": "The type of resource/resource catalog that best describes the work.",
             "abstract": "Resource Type is a Portal-specific classification that indicates how repository content is organized and displayed within the Portal.",
             "alternateName": "Resource Type",
-            "disambiguatingDescription": "Dataset Repository: A repository which holds Dataset records. Dataset metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Computational Tool Repository: A repository which holds Computational Tool records. Tool metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Data Repository: A repository which holds other types of records. Records of a searchable type are aggregated from the original source and used to create Data Collection records in the Discovery Portal. Multiple records submitted to a Data Repository may end up as a single Data Collection record in the Discovery Portal.; Resource Catalog: A manually curated record about the repository/resource/portal etc. itself. Repositories displayed only as Resource Catalogs in the Discovery Portal are not sources of record ingest at this time.; Sample Repository: A repository which holds biological specimen or sample records. Metadata records about samples are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Program Collection: A manually curated record about a research program or network.; other: defined in NCIT or T4FS",
+            "disambiguatingDescription": "Dataset Repository: A repository which holds Dataset records. Dataset metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Computational Tool Repository: A repository which holds Computational Tool records. Tool metadata records are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Data Repository: A repository which holds other types of records. Records of a searchable type are aggregated from the original source and used to create Data Collection records in the Discovery Portal. Multiple records submitted to a Data Repository may end up as a single Data Collection record in the Discovery Portal.; Resource Catalog: A manually curated record about the repository/resource/portal etc. itself. Repositories displayed only as Resource Catalogs in the Discovery Portal are not sources of record ingest at this time.; Sample Repository: A repository which holds biological specimen or sample records. Metadata records about samples are mapped and directly ingested into the Discovery Portal on a one-to-one basis.; Program Collection: A manually curated record about a research program or network.; Other: Defined in NCIT or T4FS.",
             "anyOf": [
               {
                 "type": "string",
@@ -6560,7 +6560,7 @@
             "description": "The status of the ResourceCatalog. Expected to be one of the following values: Draft (The resource is under development), Active (The resource is currently working and available), Maintenance (The resource is temporarily unavailable for maintenance), Accepting Data (The resource is Active AND Accepting submissions), Not Accepting Data (The resource is Active but is NOT Accepting submissions), Retired (The resource is no longer available).",
             "abstract": "Status of the resource: Active, Accepting Data, Not Accepting Data, Maintenance, Draft, or Retired",
             "alternateName": "Status",
-            "disambiguatingDescription": "Draft: Under development; Active: Currently working and available; Maintenance: Temporarily unavailable for maintenance; Accepting Data: Active AND Accepting submissions; Not Accepting Data: Active but is NOT Accepting submissions; Retired: No longer available.",
+            "disambiguatingDescription": "Draft: Under development.; Active: Currently working and available.; Maintenance: Temporarily unavailable for maintenance.; Accepting Data: Active AND Accepting submissions.; Not Accepting Data: Active but is NOT Accepting submissions.; Retired: No longer available.",
             "type": "string",
             "enum": ["Draft", "Active", "Maintenance", "Accepting Data", "Not Accepting Data", "Retired"],
             "owl:cardinality": "one"
@@ -7412,7 +7412,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
+                "disambiguatingDescription": "Province: A large administrative division of a country, often with its own regional government.; District: A subdivision of a province, state, or region used for local administration.; Chiefdom: A territory ruled by a traditional chief, common in parts of West Africa.; Village: A small rural community, usually smaller than a town.; City: A large, densely populated urban area with its own local government.; Country: A sovereign nation with its own government and defined borders.; Prefecture: An administrative division headed by a prefect, used in places like Japan, France, and Guinea.; Sub-prefecture: A smaller administrative unit within a prefecture.; Clan: A group of families who share a common ancestor or heritage.; Federal Capital Territory: A special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state.; State: A self-governing region within a federal country, such as Nigeria or the United States.; Local Government Area: The third tier of government in Nigeria, similar to a county or municipality.; Ward: The smallest electoral or administrative unit within a local government area or city.; Region: A broad area defined by geography, culture, or administration, often larger than a district.; Continent: One of Earth's seven major landmasses, such as Africa or Asia.; Military installation: A facility or base used by armed forces for operations, training, or housing.; Other: Any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -7442,7 +7442,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: the subjects reside in the geographic area; Exposure: the subjects were exposed to a disease-causing agent in the geographic area; Collection: the data or samples were collected in the geographic area; Treatment: the subjects or samples were treated in the geographic area; Study location: the study was conducted in the geographic area; Item location: the sample or item is located in the geographic area; Other: there is a different relationship between the geographic area and the resource; Unknown: the relationship between the geographic area and the resource is not known",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -8005,7 +8005,7 @@
             "description": "Conditions that affect the availability of, or method(s) of access to, the sample. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), or embargoed (unpublished).",
             "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), or Embargoed (not yet available)",
             "alternateName": "Conditions Of Access",
-            "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available",
+            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed"],
             "owl:cardinality": "one"
@@ -9746,7 +9746,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -9800,7 +9800,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -9884,7 +9884,7 @@
             "description": "The status of the Sample. Expected to be one of the following values: Bespoke (The sample is made-to-order), Available (The sample is currently available), Backordered (The sample is temporarily unavailable or out-of-stock), Retired (The sample is no longer available).",
             "abstract": "Status of the resource: Bespoke, Available, Backordered, or Retired",
             "alternateName": "Status",
-            "disambiguatingDescription": "Bespoke: Made-to-order; Available: Currently available; Backordered: Temporarily unavailable or out-of-stock; Retired: No longer available",
+            "disambiguatingDescription": "Bespoke: Made-to-order.; Available: Currently available.; Backordered: Temporarily unavailable or out-of-stock.; Retired: No longer available.",
             "type": "string",
             "enum": ["Bespoke", "Available", "Backordered", "Retired"],
             "owl:cardinality": "one"
@@ -9910,7 +9910,7 @@
             "description": "The subclassification of the Sample based on where it was intended to be indexed. Use 'ExperimentalRunSample' for samples intended for sequencing and other experimental run repositories vs 'BioSample' for samples intended for biospecimen, biobank, or other biological reagent repositories. If a sample is expected to be indexed in both types, use an array and list both types.",
             "abstract": "More classifications for the sample",
             "alternateName": "Also Classified As",
-            "disambiguatingDescription": "ExperimentalRunSample: samples intended for sequencing and other experimental run repositories; BioSample: samples intended for biospecimen, biobank, or other biological reagent repositories",
+            "disambiguatingDescription": "ExperimentalRunSample: Samples intended for sequencing and other experimental run repositories.; BioSample: Samples intended for biospecimen, biobank, or other biological reagent repositories.",
             "anyOf": [
               {
                 "type": "array",
@@ -10788,7 +10788,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
+                "disambiguatingDescription": "Province: A large administrative division of a country, often with its own regional government.; District: A subdivision of a province, state, or region used for local administration.; Chiefdom: A territory ruled by a traditional chief, common in parts of West Africa.; Village: A small rural community, usually smaller than a town.; City: A large, densely populated urban area with its own local government.; Country: A sovereign nation with its own government and defined borders.; Prefecture: An administrative division headed by a prefect, used in places like Japan, France, and Guinea.; Sub-prefecture: A smaller administrative unit within a prefecture.; Clan: A group of families who share a common ancestor or heritage.; Federal Capital Territory: A special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state.; State: A self-governing region within a federal country, such as Nigeria or the United States.; Local Government Area: The third tier of government in Nigeria, similar to a county or municipality.; Ward: The smallest electoral or administrative unit within a local government area or city.; Region: A broad area defined by geography, culture, or administration, often larger than a district.; Continent: One of Earth's seven major landmasses, such as Africa or Asia.; Military installation: A facility or base used by armed forces for operations, training, or housing.; Other: Any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -10818,7 +10818,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: the subjects reside in the geographic area; Exposure: the subjects were exposed to a disease-causing agent in the geographic area; Collection: the data or samples were collected in the geographic area; Treatment: the subjects or samples were treated in the geographic area; Study location: the study was conducted in the geographic area; Item location: the sample or item is located in the geographic area; Other: there is a different relationship between the geographic area and the resource; Unknown: the relationship between the geographic area and the resource is not known",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -11872,7 +11872,7 @@
                 "description": "Conditions that affect the availability of, or method(s) of access to, the sample. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), or embargoed (unpublished).",
                 "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), or Embargoed (not yet available)",
                 "alternateName": "Conditions Of Access",
-                "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available",
+                "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.",
                 "type": "string",
                 "enum": ["Closed", "Open", "Restricted", "Embargoed"],
                 "owl:cardinality": "one"
@@ -13621,7 +13621,7 @@
                           "description": "Categorization of how the date/temporal interval relates to the dataset",
                           "abstract": "The kind of temporal information",
                           "alternateName": "Time Period Type",
-                          "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                          "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                           "oneOf": [
                             {
                               "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -13675,7 +13675,7 @@
                         "description": "Categorization of how the date/temporal interval relates to the dataset",
                         "abstract": "The kind of temporal information",
                         "alternateName": "Time Period Type",
-                        "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                        "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                         "oneOf": [
                           {
                             "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -13785,7 +13785,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
+                "disambiguatingDescription": "Province: A large administrative division of a country, often with its own regional government.; District: A subdivision of a province, state, or region used for local administration.; Chiefdom: A territory ruled by a traditional chief, common in parts of West Africa.; Village: A small rural community, usually smaller than a town.; City: A large, densely populated urban area with its own local government.; Country: A sovereign nation with its own government and defined borders.; Prefecture: An administrative division headed by a prefect, used in places like Japan, France, and Guinea.; Sub-prefecture: A smaller administrative unit within a prefecture.; Clan: A group of families who share a common ancestor or heritage.; Federal Capital Territory: A special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state.; State: A self-governing region within a federal country, such as Nigeria or the United States.; Local Government Area: The third tier of government in Nigeria, similar to a county or municipality.; Ward: The smallest electoral or administrative unit within a local government area or city.; Region: A broad area defined by geography, culture, or administration, often larger than a district.; Continent: One of Earth's seven major landmasses, such as Africa or Asia.; Military installation: A facility or base used by armed forces for operations, training, or housing.; Other: Any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -13815,7 +13815,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: the subjects reside in the geographic area; Exposure: the subjects were exposed to a disease-causing agent in the geographic area; Collection: the data or samples were collected in the geographic area; Treatment: the subjects or samples were treated in the geographic area; Study location: the study was conducted in the geographic area; Item location: the sample or item is located in the geographic area; Other: there is a different relationship between the geographic area and the resource; Unknown: the relationship between the geographic area and the resource is not known",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -14200,7 +14200,7 @@
             "description": "Conditions that affect the availability of, or method(s) of access to the source records included in the data collection. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), or embargoed (unpublished).",
             "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), or Embargoed (not yet available)",
             "alternateName": "Conditions Of Access",
-            "disambiguatingDescription": "Open: freely available; Restricted: limits on use; Closed: registration or approval required; Embargoed: not yet available",
+            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed"],
             "owl:cardinality": "one"
@@ -14605,7 +14605,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -14659,7 +14659,7 @@
                     "description": "Categorization of how the date/temporal interval relates to the dataset",
                     "abstract": "The kind of temporal information",
                     "alternateName": "Time Period Type",
-                    "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                    "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                     "oneOf": [
                       {
                         "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
@@ -16727,7 +16727,7 @@
                 "description": "the type of administrative area, such as country, state, county, or city",
                 "abstract": "The type of geographic area defined by how it is administered or governed",
                 "alternateName": "Administrative Type",
-                "disambiguatingDescription": "Province: a large administrative division of a country, often with its own regional government; District: a subdivision of a province, state, or region used for local administration; Chiefdom: a territory ruled by a traditional chief, common in parts of West Africa; Village: a small rural community, usually smaller than a town; City: a large, densely populated urban area with its own local government; Country: a sovereign nation with its own government and defined borders; Prefecture: an administrative division headed by a prefect, used in places like Japan, France, and Guinea; Sub-prefecture: a smaller administrative unit within a prefecture; Clan: a group of families who share a common ancestor or heritage; Federal Capital Territory: a special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state; State: a self-governing region within a federal country, such as Nigeria or the United States; Local Government Area: the third tier of government in Nigeria, similar to a county or municipality; Ward: the smallest electoral or administrative unit within a local government area or city; Region: a broad area defined by geography, culture, or administration, often larger than a district; Continent: one of Earth's seven major landmasses, such as Africa or Asia; Military installation: a facility or base used by armed forces for operations, training, or housing; Other: any location type that doesn't fit the categories listed above.",
+                "disambiguatingDescription": "Province: A large administrative division of a country, often with its own regional government.; District: A subdivision of a province, state, or region used for local administration.; Chiefdom: A territory ruled by a traditional chief, common in parts of West Africa.; Village: A small rural community, usually smaller than a town.; City: A large, densely populated urban area with its own local government.; Country: A sovereign nation with its own government and defined borders.; Prefecture: An administrative division headed by a prefect, used in places like Japan, France, and Guinea.; Sub-prefecture: A smaller administrative unit within a prefecture.; Clan: A group of families who share a common ancestor or heritage.; Federal Capital Territory: A special area, such as Abuja in Nigeria, that serves as the national capital and isn't part of any state.; State: A self-governing region within a federal country, such as Nigeria or the United States.; Local Government Area: The third tier of government in Nigeria, similar to a county or municipality.; Ward: The smallest electoral or administrative unit within a local government area or city.; Region: A broad area defined by geography, culture, or administration, often larger than a district.; Continent: One of Earth's seven major landmasses, such as Africa or Asia.; Military installation: A facility or base used by armed forces for operations, training, or housing.; Other: Any location type that doesn't fit the categories listed above.",
                 "enum": ["province", "district", "chiefdom", "village", "city", "country", "prefecture", "sub-prefecture", "clan", "Federal Capital Territory", "state", "Local Government Area", "ward", "region", "continent", "military installation", "other"],
                 "type": "string"
               },
@@ -16757,7 +16757,7 @@
                 "description": "Categorization of how the location relates to the dataset",
                 "abstract": "How the location relates to the resource",
                 "alternateName": "Location Type",
-                "disambiguatingDescription": "Residence: the subjects reside in the geographic area; Exposure: the subjects were exposed to a disease-causing agent in the geographic area; Collection: the data or samples were collected in the geographic area; Treatment: the subjects or samples were treated in the geographic area; Study location: the study was conducted in the geographic area; Item location: the sample or item is located in the geographic area; Other: there is a different relationship between the geographic area and the resource; Unknown: the relationship between the geographic area and the resource is not known",
+                "disambiguatingDescription": "Residence: The subjects reside in the geographic area.; Exposure: The subjects were exposed to a disease-causing agent in the geographic area.; Collection: The data or samples were collected in the geographic area.; Treatment: The subjects or samples were treated in the geographic area.; Study location: The study was conducted in the geographic area.; Item location: The sample or item is located in the geographic area.; Other: There is a different relationship between the geographic area and the resource.; Unknown: The relationship between the geographic area and the resource is not known.",
                 "oneOf": [
                   {
                     "enum": ["residence", "exposure", "collection", "screening", "treatment", "study location", "item location", "other", "unknown"],
@@ -17421,7 +17421,7 @@
                       "description": "Categorization of how the date/temporal interval relates to the dataset",
                       "abstract": "The kind of temporal information",
                       "alternateName": "Time Period Type",
-                      "disambiguatingDescription": "Exposure: time period in which the subject was exposed to a disease-causing agent; Collection: time period in which the data or samples were collected; screening: time period in which subjects were screened; Treatment: time period in which subjects were treated; Study date: time period in which the study was active; Other: time period in which some known other activity took place; Unknown: time period provided without context",
+                      "disambiguatingDescription": "Exposure: Time period in which the subject was exposed to a disease-causing agent.; Collection: Time period in which the data or samples were collected.; Screening: Time period in which subjects were screened.; Treatment: Time period in which subjects were treated.; Study date: Time period in which the study was active.; Other: Time period in which some known other activity took place.; Unknown: Time period provided without context.",
                       "oneOf": [
                         {
                           "enum": ["exposure", "collection", "screening", "treatment", "study date", "other", "unknown"],
