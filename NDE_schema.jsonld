@@ -2824,7 +2824,7 @@
       "@id": "nde:ComputationalTool",
       "@type": "rdfs:Class",
       "rdfs:comment": "ComputationalTools (software, workflows, computational tools, code) contained in the NIAID Data Ecosystem. The NIAID Data Ecosystem is a secure environment to find, access and analyze immune-mediated and infectious disease data and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
-      "abstract": "ComputationalTools (software, workflows, computational tools, code) contained in the NIAID Data Ecosystem.",
+      "abstract": "Computational Tools (software, workflows, computational tools, code) contained in the NIAID Data Ecosystem.",
       "rdfs:label": "ComputationalTool",
       "rdfs:subClassOf": {
         "@id": "niaid:ComputationalTool"
@@ -5028,7 +5028,7 @@
       "@id": "nde:ResourceCatalog",
       "@type": "rdfs:Class",
       "rdfs:comment": "ResourceCatalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc. The NIAID Data Ecosystem is an environment to find and access infectious and immune-mediated disease data, resources and computational tools to speed the development of diagnostics, therapeutics, and vaccines. The NIAID Data Ecosystem Discovery Portal harvests metadata from dataset repository and harmonizes them to this schema to enable easy cross-platform dataset searching and filtering.",
-      "abstract": "ResourceCatalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc.",
+      "abstract": "Resource Catalogs (collections of scientific information or research outputs) contained in the NIAID Data Ecosystem. Resource catalogs include databases, repositories, knowledge bases, citation indices, software indices, browser-based data portals (web portals), etc.",
       "rdfs:label": "ResourceCatalog",
       "rdfs:subClassOf": {
         "@id": "schema:Collection"
@@ -7490,6 +7490,7 @@
       "@id": "nde:DefinedTerm",
       "@type": "rdfs:Class",
       "rdfs:comment": "A word, name, acronym, phrase, etc. with a formal definition. Often used in the context of category or subject classification, glossaries or dictionaries, product or creative work types, etc. Use the name property for the term being defined, use termCode if the term has an alpha-numeric code allocated, use description to provide the definition of the term.",
+      "abstract": "A Defined Term is reusable term from a Defined Term Set such as a controlled vocabulary, ontology, etc.",
       "rdfs:label": "DefinedTerm",
       "rdfs:subClassOf": {
         "@id": "schema:DefinedTerm"
@@ -10868,7 +10869,7 @@
       "@id": "nde:SampleCollection",
       "@type": "rdfs:Class",
       "rdfs:comment": "Sample collections contained in the NIAID Data Ecosystem. A SampleCollection is a collection of samples with some aggregate information about the collection itself. A SampleCollection can be useful for describing sample information when only aggregated sample-level metadata is provided due to privacy issues that prevent sharing of individual sample-level metadata record.",
-      "abstract": "Samples collections contained in the NIAID Data Ecosystem. A sample collection is an aggregate sample record.",
+      "abstract": "Sample Collections contained in the NIAID Data Ecosystem. A sample collection is a single record that aggregates and lists/links multiple sample records.",
       "rdfs:label": "SampleCollection",
       "rdfs:subClassOf": {
           "@id": "schema:ItemList"
@@ -16811,6 +16812,7 @@
       "@id": "nde:SemanticTriple",
       "@type": "rdfs:Class",
       "rdfs:comment": "The SemanticTriple is a structured representation of a subject–predicate–object assertion, modeled after the RDF triple pattern used in knowledge graphs and linked data systems. While schema.org/Statement provides a general mechanism for reifying claims about entities, SemanticTriple makes the triple structure explicit and unambiguous, enabling direct, lossless translation between schema.org markup and RDF-based knowledge graph formats such as RDF/XML, Turtle, JSON-LD, and N-Triples.",
+      "abstract": "Semantic Triples contained within the NIAID Data Ecosystem. A semantic triple is the basic unit of a subject-predicate-object assertion.",
       "rdfs:label": "SemanticTriple",
       "schemaVersion": [
         "https://schema.org/docs/releases.html#v30.0", "v0.2 - 2026.11.18"
@@ -17154,6 +17156,7 @@
       "@id": "nde:Inference",
       "@type": "rdfs:Class",
       "rdfs:comment": "The Inference Type describes a discrete observation, assertion, result/conclusion drawn from and/or about a dataset or a collection of data. Note that while the Inference type itself is used to model or capture a primary observation, assertion, result/conclusion akin to a semantic triple; its schema.org-based structure may also include provenance-related information (akin to provenance-related semantic triples). Lastly, the schema include key Discovery Portal properties to enable improved search.",
+      "abstract": "Inferences contained within the NIAID Data Ecosystem. Inferences are observations, nanoresults, assertions, etc. derived from analyzing a dataset.",
       "rdfs:label": "Inference",
       "rdfs:subClassOf": {
         "@id": "schema:Observation"
