@@ -5900,10 +5900,10 @@
             ]
           },
           "conditionsOfAccess": {
-            "description": "Conditions that affect the availability of, or method(s) of access to, the work. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), embargoed (unpublished), varied (access varies by record), unknown (conditions of access information was not found).",
-            "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), Embargoed (not yet available), Varied (differs by record), or Unknown (not found).",
+            "description": "Conditions that affect the availability of, or method(s) of access to, the work. Options include open (freely available), restricted (may include restrictions such as on use), closed (requires registration to access), varied (access varies by record), unknown (conditions of access information was not found).",
+            "abstract": "How the resource can be accessed: Open (freely available), Restricted (limits on use), Closed (registration or approval required), Varied (differs by record), or Unknown (not found).",
             "alternateName": "Conditions of Access",
-            "disambiguatingDescription": "Open: Freely available.; Restricted: Limits on use.; Closed: Registration or approval required.; Embargoed: Not yet available.; Varied: Differs by record.; Unknown: Not found.",
+            "disambiguatingDescription": "Open: The data in the repository is freely available.; Restricted: The repository may include restrictions such as for access or use; Closed: The repository requires registration to access.; Varied: The repository contains data that varies at the record level.; Unknown: The conditions of access for the repository were not found.",
             "type": "string",
             "enum": ["Closed", "Open", "Restricted", "Embargoed", "Varied", "Unknown"],
             "owl:cardinality": "one"
